@@ -1,2 +1,2 @@
-stepper
-* improve the grips on cad model (pink on our model) 
+Lithography Stepper V2.1+ Build
+* `COUPLERS: DARK GREY`: Improve the grips on the CAD model (Pink grips)
